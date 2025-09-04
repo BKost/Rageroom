@@ -1,0 +1,280 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+@font-face {
+  font-family: "MyFont";
+  src: url("fonts/Garet-Book.woff2") format("woff2"),
+    url("fonts/Garet-Book.woff") format("woff");
+}
+
+html {
+  font-family: "MyFont";
+
+  font-size: 62.5%;
+}
+
+input,
+button {
+  font-family: "MyFont";
+}
+
+button,
+.checkbox {
+  cursor: pointer;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  color: #2e2e2e;
+  color: #e8e8e8;
+
+  background-image: url(/images/RRBackgrDark.png);
+  background-size: cover; /* makes it fill the header */
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+header {
+  /* background-image: url(/images/RRBackgrDark.png);
+  background-size: cover; 
+  background-position: center -300px;
+  background-repeat: no-repeat;
+  width: 100vw;
+  height: 100vh; */
+
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  margin: 0 5%;
+}
+
+.logo-container {
+  /* border: 1px solid black; */
+  height: fit-content;
+
+  margin-top: 9em;
+}
+
+.logo-container img {
+  max-width: 450px; /* adjust max size */
+  width: 100%; /* scale down if needed */
+  height: auto; /* maintain aspect ratio */
+  display: block; /* removes extra inline spacing */
+}
+
+form {
+  display: flex;
+  gap: 1.6em;
+
+  margin-top: 4em;
+}
+
+.inputs-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6em;
+  align-items: end;
+}
+
+/* input {
+  padding: 6px 12px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #212529;
+  background-color: #fff;
+  background-clip: padding-box;
+  border: 1px solid #ced4da;
+  appearance: none;
+  border-radius: 4px;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  :focus {
+    color: #212529;
+    background-color: #fff;
+    border-color: #86b7fe;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem rgb(13 110 253 / 25%);
+  }
+} */
+
+input[type="mail"] {
+  /* Rectangle 19 */
+  appearance: none;
+  outline: none;
+  font-family: "MyFont";
+  width: 322.4px;
+  height: 41.6px;
+  font-size: 1.8rem;
+  color: #e8e8e8;
+
+  /* background: #ffffff; */
+  background-color: #383838;
+
+  border: 2px solid #b1b1b1;
+  border-radius: 8px;
+
+  padding: 10px 15px;
+
+  transition: border 0.2s ease;
+}
+
+input:focus {
+  border-color: #ff8001; /* change border color on focus */
+}
+
+.label-checkbox {
+  font-size: 1.2rem;
+}
+
+.checkbox-wrapper-46 input[type="checkbox"] {
+  display: none;
+  visibility: hidden;
+}
+
+.checkbox-wrapper-46 .cbx {
+  margin: auto;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: pointer;
+}
+.checkbox-wrapper-46 .cbx span {
+  display: inline-block;
+  vertical-align: middle;
+  transform: translate3d(0, 0, 0);
+}
+.checkbox-wrapper-46 .cbx span:first-child {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  transform: scale(1);
+  vertical-align: middle;
+  border: 2px solid #b1b1b1;
+  transition: all 0.2s ease;
+  margin-left: 1em;
+}
+.checkbox-wrapper-46 .cbx span:first-child svg {
+  position: absolute;
+  top: 3px;
+  left: 2px;
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 16px;
+  stroke-dashoffset: 16px;
+  transition: all 0.3s ease;
+  transition-delay: 0.1s;
+  transform: translate3d(0, 0, 0);
+}
+.checkbox-wrapper-46 .cbx span:first-child:before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: #506eec;
+  display: block;
+  transform: scale(0);
+  opacity: 1;
+  border-radius: 50%;
+}
+.checkbox-wrapper-46 .cbx span:last-child {
+  padding-left: 8px;
+}
+.checkbox-wrapper-46 .cbx:hover span:first-child {
+  border-color: #506eec;
+}
+
+.checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child {
+  background: #506eec;
+  border-color: #506eec;
+  animation: wave-46 0.4s ease;
+}
+.checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child svg {
+  stroke-dashoffset: 0;
+}
+.checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child:before {
+  transform: scale(3.5);
+  opacity: 0;
+  transition: all 0.6s ease;
+}
+
+@keyframes wave-46 {
+  50% {
+    transform: scale(0.9);
+  }
+}
+
+button {
+  font-family: "MyFont";
+  width: fit-content;
+  padding-right: 1em;
+  padding-left: 1em;
+  height: 41.6px;
+  font-weight: 400;
+  border: none;
+  font-size: 1.8rem;
+
+  background: #ffffff;
+  /* border: 2px solid #b1b1b1; */
+  border-radius: 8px;
+
+  color: white;
+
+  background: linear-gradient(89.1deg, #ff730f 0%, #ff8001 100%);
+}
+
+/* button {
+  color: #f8f7f5;
+  background: radial-gradient(
+    95.64% 269.99% at 4.36% 100%,
+    #ac0000 0%,
+    #cb0700 100%
+  );
+}
+
+button:hover {
+  background: radial-gradient(
+    95.64% 269.99% at 4.36% 100%,
+    #b70000 0%,
+    #e60800 100%
+  );
+}
+
+button:active {
+  background: radial-gradient(
+    95.64% 269.99% at 4.36% 100%,
+    #8f0000 0%,
+    #b20600 100%
+  );
+} */
+
+@media screen and (max-width: 540px) {
+  header {
+  }
+
+  form {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  input[type="mail"] {
+    font-size: 1.6rem;
+    text-align: center;
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+    font-size: 1.6rem;
+  }
+}
